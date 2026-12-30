@@ -1,0 +1,23 @@
+<?php
+$laptop_catalog = [
+    ['Acer Aspire 3', 'Baru', 6499000, 'Core i3, RAM 8 GB, SSD 512 GB, 15.6” FHD'],
+    ['ASUS VivoBook Go 14', 'Baru', 7299000, 'Ryzen 5, RAM 8 GB, SSD 512 GB, 14” FHD'],
+    ['Lenovo IdeaPad Slim 3', 'Baru', 7999000, 'Core i5, RAM 8 GB, SSD 512 GB, 14” FHD'],
+    ['HP 14s', 'Baru', 8199000, 'Core i5, RAM 8 GB, SSD 512 GB, 14” FHD'],
+    ['Dell Inspiron 15', 'Baru', 9499000, 'Core i5, RAM 16 GB, SSD 512 GB, 15.6” FHD'],
+    ['Acer Aspire 5', 'Baru', 10499000, 'Core i5, RAM 16 GB, SSD 512 GB, 15.6” FHD'],
+    ['ASUS Zenbook 14', 'Baru', 14999000, 'Core Ultra 5, RAM 16 GB, SSD 512 GB, 14” OLED'],
+    ['Lenovo ThinkBook 14', 'Baru', 12499000, 'Core i5, RAM 16 GB, SSD 512 GB, 14” WUXGA'],
+    ['HP Pavilion Aero 13', 'Baru', 13999000, 'Ryzen 7, RAM 16 GB, SSD 1 TB, 13.3” WUXGA'],
+    ['MSI Modern 14', 'Baru', 9999000, 'Core i5, RAM 16 GB, SSD 512 GB, 14” FHD'],
+    ['ThinkPad T480', 'Sekon', 4250000, 'Core i5 Gen 8, RAM 8 GB, SSD 256 GB, 14” FHD'],
+    ['Dell Latitude 5420', 'Sekon', 5750000, 'Core i5 Gen 11, RAM 16 GB, SSD 256 GB, 14” FHD'],
+    ['HP EliteBook 840 G7', 'Sekon', 5500000, 'Core i5 Gen 10, RAM 16 GB, SSD 256 GB, 14” FHD'],
+    ['ASUS VivoBook X441', 'Sekon', 2750000, 'Core i3 Gen 7, RAM 8 GB, SSD 256 GB, 14” HD'],
+    ['Acer Swift 3 SF314', 'Sekon', 4650000, 'Core i5 Gen 10, RAM 8 GB, SSD 512 GB, 14” FHD'],
+    ['Lenovo IdeaPad 3', 'Sekon', 3900000, 'Ryzen 5 3500U, RAM 8 GB, SSD 256 GB, 14” FHD'],
+    ['MacBook Air M1', 'Sekon', 10500000, 'Apple M1, RAM 8 GB, SSD 256 GB, 13.3” Retina'],
+    ['MacBook Pro 13 Intel', 'Sekon', 8900000, 'Core i5 Gen 8, RAM 8 GB, SSD 256 GB, 13.3” Retina'],
+    ['Microsoft Surface Laptop 4', 'Sekon', 7800000, 'Ryzen 5, RAM 8 GB, SSD 256 GB, 13.5” Touch'],
+    ['Acer Nitro 5', 'Sekon', 8250000, 'Core i5 Gen 10, RAM 16 GB, SSD 512 GB, GTX 1650, 15.6”'],
+];
