@@ -1,0 +1,27 @@
+# Halaman awal domain: beranda publik (admin/pelanggan masuk lewat tombol Masuk)
+DirectoryIndex beranda.php index.php
+
+# Matikan daftar isi folder
+Options -Indexes
+
+# Blokir file yang tidak boleh dibuka lewat browser
+<FilesMatch "(^config\.local(\.example)?\.php$|\.sql$|\.md$|^error_log$|^php_errorlog$)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Setelah SSL aktif di hosting, buka komentar tiga baris berikut agar selalu memakai HTTPS:
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
